@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use Zabar Mini, its model files, or its outputs, please cite it as below."
+title: "Zabar Mini: A Small Offline Urdu Diacritizer"
+type: software
+authors:
+  - family-names: Khalil
+    given-names: Muhammad Mahwiz
+repository-code: "https://github.com/mwzkhalil/zabar-mini"
+url: "https://huggingface.co/mahwizzzz/Zabar-Mini"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+keywords:
+  - Urdu
+  - diacritization
+  - natural language processing
+  - low-resource languages
+preferred-citation:
+  type: article
+  title: "Zabar Mini: A Small Offline Urdu Diacritizer"
+  authors:
+    - family-names: Khalil
+      given-names: Muhammad Mahwiz
+  year: 2026
+  url: "https://github.com/mwzkhalil/zabar-mini"

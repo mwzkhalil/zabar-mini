@@ -1,0 +1,85 @@
+Zabar Mini Model License
+Version 1.0, December 2026
+
+Copyright (c) 2026 Muhammad Mahwiz Khalil. All rights reserved except as
+granted below.
+
+This license covers the Zabar Mini model files and anything derived from them:
+zabar.onnx, weights.safetensors, priors.json, Zabar_Mini.html, zabar.wasm, and
+any other trained parameters, lookup tables, or exported builds published by
+the author on GitHub (github.com/mwzkhalil/zabar-mini) or Hugging Face
+(huggingface.co/mahwizzzz/Zabar-Mini) (together, the "Model"). The source code
+in this repository is licensed separately under the MIT License (see LICENSE).
+
+1. Grant
+
+   Subject to the conditions below, the author grants you a worldwide,
+   royalty-free, non-exclusive, non-transferable, revocable license to use,
+   copy, and modify the Model for non-commercial research, teaching, and
+   personal use.
+
+2. Citation required
+
+   (a) Any paper, thesis, report, preprint, poster, talk, benchmark, dataset,
+       or other publication that uses the Model, its outputs, or a Derivative
+       must cite the work listed in CITATION.cff (also given in README.md).
+   (b) Any software, service, demo, or model card that uses or includes the
+       Model or a Derivative must state, in a place users can see:
+       "Uses Zabar Mini by Muhammad Mahwiz Khalil
+        (https://github.com/mwzkhalil/zabar-mini)".
+
+3. Redistribution
+
+   You may redistribute the Model or a Derivative only for non-commercial
+   purposes, and only if you:
+   (a) include a complete copy of this license and CITATION.cff;
+   (b) keep all copyright, license, and attribution notices intact;
+   (c) clearly mark any changes you made; and
+   (d) license the Derivative under these same terms, with no added
+       restrictions that conflict with them.
+
+4. No commercial use without permission
+
+   Commercial use is not permitted under this license. Commercial use
+   includes, among other things, selling the Model or a Derivative; offering
+   it as part of a paid product, API, or service; using it in a product or
+   service that earns revenue; and using it to build a commercial dataset.
+   For a commercial license, contact the author through the GitHub repository.
+
+5. No misrepresentation
+
+   You may not claim authorship of the Model, remove or alter its
+   attribution, or imply that the author endorses you or your work.
+   A Derivative may not be published under the name "Zabar" or "Zabar Mini"
+   without written permission; describe it as "based on Zabar Mini" instead.
+
+6. Third-party data
+
+   The Model was trained on, and its priors are derived from, third-party
+   resources, including Ali and Hussain, "Automatic Diacritization for Urdu"
+   (CLT 2010), and the Makhzan corpus. No clear redistribution license was
+   identified for the Ali and Hussain resources. This license grants rights
+   only in the author's own contribution. You are responsible for obtaining
+   any rights needed from those third parties before redistribution or any
+   use beyond research.
+
+7. Termination
+
+   Your rights under this license end automatically if you breach any of its
+   terms. If you cure the breach within 30 days of becoming aware of it, your
+   rights are reinstated unless the author has notified you otherwise.
+
+8. Definitions
+
+   "Derivative" means any modified, fine-tuned, distilled, quantized,
+   converted, or merged version of the Model, and any model trained in whole
+   or in part on the Model's outputs for the purpose of reproducing its
+   behaviour.
+
+9. No warranty; limitation of liability
+
+   THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING WARRANTIES OF ACCURACY, MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE MODEL IS A RESEARCH PROTOTYPE
+   AND ITS OUTPUT MAY BE WRONG. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE MODEL OR ITS USE.

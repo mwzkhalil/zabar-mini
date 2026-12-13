@@ -79,4 +79,32 @@ See [training/README.md](training/README.md).
 
 ## License
 
-Code is released under the MIT License. The license does not cover the model files or the training data. No clear redistribution license was identified for the Ali and Hussain resources, and the model priors are derived from them. Obtain rights clarification before redistribution or commercial use.
+| Part | License |
+|---|---|
+| Code (`zabar/`, `training/`, `web/` sources) | [MIT](LICENSE) |
+| Model files (`zabar.onnx`, `weights.safetensors`, `priors.json`, `Zabar_Mini.html`, `zabar.wasm`) | [Zabar Mini Model License](LICENSE-MODEL): non-commercial research use, citation required |
+| Training data | Not covered. Owned by the original authors. |
+
+Under the model license:
+
+- **Citation is required.** Any publication that uses the model or its outputs must cite the paper below. Any software, demo or service that uses it must credit "Zabar Mini by Muhammad Mahwiz Khalil".
+- **No commercial use** without written permission from the author.
+- **Redistribution** must keep this license, `CITATION.cff` and all notices, and derivatives must use the same terms.
+- Derivatives may not be called "Zabar" or "Zabar Mini"; call them "based on Zabar Mini".
+
+No clear redistribution license was identified for the Ali and Hussain resources, and the model priors are derived from them. The model license grants rights only in the author's own work. Obtain rights clarification from the data owners before redistribution or commercial use.
+
+## Citation
+
+If you use Zabar Mini, cite:
+
+```bibtex
+@article{khalil2026zabarmini,
+  title  = {Zabar Mini: A Small Offline Urdu Diacritizer},
+  author = {Khalil, Muhammad Mahwiz},
+  year   = {2026},
+  url    = {https://github.com/mwzkhalil/zabar-mini}
+}
+```
+
+GitHub also shows this under "Cite this repository" via [`CITATION.cff`](CITATION.cff).
