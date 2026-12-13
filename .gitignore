@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+data/
+results/
+aud/
+makh/
+newrun/
+newmodel/
+*.onnx
+*.safetensors
+priors.json
+Zabar_Mini.html
